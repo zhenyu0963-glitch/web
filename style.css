@@ -1,0 +1,768 @@
+/* ===================================================
+   拾光甜室 主題樣式設定 (RWD & 照片藝廊雙端優化)
+   配色概念：奶油白 (#FDFBF7)、木質棕 (#8A6B53)、暖黃金 (#E0A053)
+   =================================================== */
+
+:root {
+  --bg-cream: #FDFBF7;
+  --bg-card: #FFFFFF;
+  --text-main: #4A3E3D;
+  --text-muted: #7D6E6A;
+  --wood-brown: #8A6B53;
+  --wood-light: #CBB29D;
+  --warm-yellow: #E0A053;
+  --accent-soft: #F4EADF;
+  --font-serif: 'Noto Serif TC', serif;
+  --font-sans: 'Zen Maru Gothic', sans-serif;
+  --touch-target-min: 48px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  line-height: 1.8;
+  padding-bottom: 60px; /* 為手機底部固定列留白 */
+}
+
+/* 容器寬度 */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 70px 0;
+}
+
+.bg-cream {
+  background-color: var(--accent-soft);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  color: var(--wood-brown);
+  letter-spacing: 2px;
+}
+
+.section-title .title-sub {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-top: 4px;
+}
+
+/* 導覽列 */
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: rgba(253, 251, 247, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--wood-light);
+  z-index: 100;
+  padding: 12px 0;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--wood-brown);
+  text-decoration: none;
+  letter-spacing: 1.5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-badge {
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: normal;
+  font-family: var(--font-sans);
+}
+
+.status-badge.open {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+  border: 1px solid #A5D6A7;
+}
+
+.status-badge.closed {
+  background-color: #FFEBEE;
+  color: #C62828;
+  border: 1px solid #EF9A9A;
+}
+
+.nav-drawer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+  padding: 8px 4px;
+}
+
+.nav-menu a:hover {
+  color: var(--warm-yellow);
+}
+
+.mobile-nav-footer {
+  display: none;
+}
+
+.hamburger-btn {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  flex-direction: column;
+  gap: 5px;
+  z-index: 102;
+  min-height: var(--touch-target-min);
+  min-width: var(--touch-target-min);
+  justify-content: center;
+}
+
+.hamburger-btn .bar {
+  width: 24px;
+  height: 2.5px;
+  background-color: var(--wood-brown);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Hero 區塊 - 溫暖質感背景與圖片覆蓋 */
+.hero {
+  position: relative;
+  background: linear-gradient(rgba(74, 62, 61, 0.45), rgba(74, 62, 61, 0.55)),
+              url('images/cafe_interior.png') center/cover no-repeat;
+  min-height: 72vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #FFFFFF;
+  padding: 50px 20px;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 680px;
+  z-index: 2;
+}
+
+.hero .subtitle {
+  font-size: 1.05rem;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-family: var(--font-serif);
+  font-size: 2.3rem;
+  margin-bottom: 18px;
+  line-height: 1.4;
+  letter-spacing: 2px;
+}
+
+.hero .desc {
+  font-size: 1rem;
+  margin-bottom: 30px;
+  opacity: 0.92;
+  font-weight: 300;
+}
+
+.hero-cta-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--warm-yellow);
+  color: #FFFFFF;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  min-height: var(--touch-target-min);
+  transition: background-color 0.3s ease;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  min-height: var(--touch-target-min);
+  backdrop-filter: blur(4px);
+}
+
+/* 關於拾光 - 兩欄圖文排版 */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-img-box {
+  position: relative;
+}
+
+.about-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.img-caption {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 8px;
+  text-align: center;
+}
+
+.about-text h3 {
+  font-family: var(--font-serif);
+  color: var(--wood-brown);
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+/* 特色與堅持 */
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  background-color: var(--bg-card);
+  padding: 25px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+  border: 1px solid var(--accent-soft);
+}
+
+.card-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.feature-card h3 {
+  font-family: var(--font-serif);
+  color: var(--wood-brown);
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.feature-card p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+/* 招牌甜點特寫藝廊 (Gallery) */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.gallery-card {
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.gallery-img-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-card:hover .gallery-img {
+  transform: scale(1.05);
+}
+
+.price-tag {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: rgba(74, 62, 61, 0.85);
+  color: #FFFFFF;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  backdrop-filter: blur(4px);
+}
+
+.gallery-info {
+  padding: 20px;
+}
+
+.gallery-info h3 {
+  font-family: var(--font-serif);
+  color: var(--wood-brown);
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.gallery-info p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* 美味菜單 */
+.menu-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.menu-category {
+  background-color: var(--bg-card);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.menu-category h3 {
+  font-family: var(--font-serif);
+  color: var(--wood-brown);
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--accent-soft);
+  padding-bottom: 10px;
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+.item-name {
+  white-space: nowrap;
+}
+
+.item-dots {
+  flex-grow: 1;
+  border-bottom: 1px dashed var(--wood-light);
+  margin: 0 10px;
+  min-width: 15px;
+}
+
+.item-price {
+  font-weight: 500;
+  color: var(--wood-brown);
+  white-space: nowrap;
+}
+
+.tag-badge {
+  background-color: var(--warm-yellow);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin-left: 5px;
+}
+
+/* 互動功能區塊 */
+.interactive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.interactive-card {
+  background-color: var(--bg-card);
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+  border: 1px solid var(--accent-soft);
+}
+
+.interactive-card h3 {
+  font-family: var(--font-serif);
+  color: var(--wood-brown);
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.card-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.mood-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mood-btn {
+  background-color: var(--accent-soft);
+  border: 1px solid var(--wood-light);
+  color: var(--text-main);
+  padding: 12px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  text-align: left;
+  min-height: var(--touch-target-min);
+  transition: all 0.2s ease;
+}
+
+.mood-btn:hover, .mood-btn:active {
+  background-color: var(--warm-yellow);
+  color: #FFFFFF;
+  border-color: var(--warm-yellow);
+}
+
+.result-box {
+  margin-top: 18px;
+  padding: 15px;
+  background-color: var(--bg-cream);
+  border-radius: 8px;
+  border-left: 4px solid var(--warm-yellow);
+}
+
+.result-box.hidden {
+  display: none;
+}
+
+/* 低消試算器 (觸控優化) */
+.touch-checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.touch-btn {
+  cursor: pointer;
+  user-select: none;
+}
+
+.touch-btn input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.touch-btn .btn-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-cream);
+  border: 1.5px solid var(--wood-light);
+  border-radius: 8px;
+  padding: 10px 8px;
+  min-height: 52px;
+  font-size: 0.88rem;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.touch-btn .btn-box small {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.touch-btn input:checked + .btn-box {
+  background-color: var(--wood-brown);
+  color: #FFFFFF;
+  border-color: var(--wood-brown);
+}
+
+.touch-btn input:checked + .btn-box small {
+  color: #E8D8CB;
+}
+
+.row-align {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.counter-input-group {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.btn-counter {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--wood-light);
+  background-color: var(--bg-cream);
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#people-count {
+  width: 45px;
+  text-align: center;
+  font-size: 1.1rem;
+  border: none;
+  background: transparent;
+  font-weight: bold;
+}
+
+.calc-status {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  background-color: var(--bg-cream);
+}
+
+.calc-status.pass {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+}
+
+.calc-status.fail {
+  background-color: #FFF3E0;
+  color: #E65100;
+}
+
+.countdown-display {
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--wood-brown);
+  padding: 15px;
+  background-color: var(--accent-soft);
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* 門市資訊與地圖 */
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.info-card, .map-box {
+  background-color: var(--bg-card);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+  border: 1px solid var(--accent-soft);
+}
+
+.info-item {
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+}
+
+.tel-link {
+  color: var(--wood-brown);
+  text-decoration: underline;
+}
+
+.btn-map-nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--wood-brown);
+  color: #FFFFFF;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.92rem;
+  min-height: var(--touch-target-min);
+  margin-top: 10px;
+}
+
+/* 手機底部固定條 */
+.mobile-sticky-bar {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(253, 251, 247, 0.98);
+  border-top: 1px solid var(--wood-light);
+  box-shadow: 0 -4px 15px rgba(0,0,0,0.08);
+  z-index: 99;
+}
+
+.mobile-sticky-bar .bar-btn {
+  flex: 1;
+  text-align: center;
+  padding: 12px 5px;
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 0.85rem;
+  border-right: 1px solid var(--accent-soft);
+}
+
+.mobile-sticky-bar .bar-btn.highlight {
+  background-color: var(--warm-yellow);
+  color: #FFFFFF;
+}
+
+/* 頁尾 */
+footer {
+  background-color: var(--wood-brown);
+  color: #FFFFFF;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.85rem;
+}
+
+/* RWD 斷點設定 */
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hamburger-btn {
+    display: flex;
+  }
+
+  .nav-drawer {
+    position: fixed;
+    top: 0;
+    right: -280px;
+    width: 260px;
+    height: 100vh;
+    background-color: var(--bg-cream);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 80px 25px 30px;
+    box-shadow: -5px 0 20px rgba(0,0,0,0.1);
+    transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 101;
+  }
+
+  .nav-drawer.active {
+    right: 0;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+  }
+
+  .nav-menu a {
+    display: block;
+    font-size: 1.05rem;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--accent-soft);
+  }
+
+  .nav-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0,0,0,0.4);
+    z-index: 100;
+  }
+
+  .nav-overlay.active {
+    display: block;
+  }
+
+  .mobile-sticky-bar {
+    display: flex;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}

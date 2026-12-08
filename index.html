@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>拾光甜室 Time Sweet Room｜城市裡的小小避風港</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts 質感字體 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- 頂部導覽列 (支援手機漢堡選單) -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        拾光甜室
+        <span id="status-badge" class="status-badge">載入狀態中...</span>
+      </a>
+      
+      <!-- 手機端漢堡按鈕 -->
+      <button class="hamburger-btn" id="hamburger-btn" aria-label="切換導覽選單">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- 導覽選單 (手機端 Off-canvas 抽屜) -->
+      <nav class="nav-drawer" id="nav-drawer">
+        <ul class="nav-menu">
+          <li><a href="#about" class="nav-link">關於拾光</a></li>
+          <li><a href="#features" class="nav-link">特色堅持</a></li>
+          <li><a href="#gallery" class="nav-link">甜點特寫</a></li>
+          <li><a href="#menu" class="nav-link">美味菜單</a></li>
+          <li><a href="#interactive" class="nav-link">互動體驗</a></li>
+          <li><a href="#contact" class="nav-link">門市資訊</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+          <a href="tel:0412345678" class="btn-tel-call">📞 直撥門市電話 04-1234-5678</a>
+        </div>
+      </nav>
+      
+      <div class="nav-overlay" id="nav-overlay"></div>
+    </div>
+  </header>
+
+  <!-- 主視覺 Hero 區塊 -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="subtitle">城市裡的小小避風港</p>
+      <h1>拾起生活裡容易被忽略的美好片刻</h1>
+      <p class="desc">生活不一定每天都有值得慶祝的大事，但一塊喜歡的蛋糕、一杯剛好的咖啡，也能成為值得記住的小小時光。</p>
+      <div class="hero-cta-group">
+        <a href="#gallery" class="btn-primary">欣賞特寫照片</a>
+        <a href="#menu" class="btn-secondary">查看每日菜單</a>
+        <a href="tel:0412345678" class="btn-secondary mobile-only">📞 致電門市</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 關於拾光 (結合空間實景圖) -->
+  <section id="about" class="section bg-cream">
+    <div class="container">
+      <div class="section-title">
+        <h2>關於拾光</h2>
+        <p class="title-sub">About Us</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-img-box">
+          <img src="images/cafe_interior.png" alt="拾光甜室 店內舒適木質空間" class="about-img" loading="lazy">
+          <span class="img-caption">店內以奶油白、木質調與暖黃色燈光為主，營造溫柔舒服的放空氛圍。</span>
+        </div>
+        <div class="about-text">
+          <h3>城市裡的小小避風港</h3>
+          <p>「拾光甜室」是一間希望讓人放慢腳步的手作甜點店。</p>
+          <p>「拾光」代表拾起生活裡容易被忽略的美好片刻；「甜室」則是一個讓人可以安心坐下、吃點甜、聊聊天的空間。</p>
+          <p>我們不追求華麗浮誇，而是希望每一份甜點都能讓人「吃完還想念」，讓每個來到這裡的人，都能帶著一點甜離開。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 特色與堅持 -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>特色與堅持</h2>
+        <p class="title-sub">Our Beliefs</p>
+      </div>
+      <div class="feature-cards">
+        <div class="feature-card">
+          <div class="card-icon">🍓</div>
+          <h3>每日少量製作</h3>
+          <p>堅持新鮮度與高品質，不追求華麗浮誇，讓每一份甜點都能「吃完還想念」。</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">🌿</div>
+          <h3>當季天然食材</h3>
+          <p>嚴選當季水果與天然食材，降低過度加工，還原食材純粹滋味。</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">✨</div>
+          <h3>甜度清爽不過重</h3>
+          <p>調配剛好的甜度，讓食材本身的風味成為主角，順口無負擔。</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">☕</div>
+          <h3>溫柔舒服空間</h3>
+          <p>店內以奶油白、木質調與暖黃色燈光為主，營造溫馨安心的放空氛圍。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 招牌甜點影像藝廊 (照片圖卡專區) -->
+  <section id="gallery" class="section bg-cream">
+    <div class="container">
+      <div class="section-title">
+        <h2>招牌手作甜點賞</h2>
+        <p class="title-sub">Featured Photo Gallery</p>
+      </div>
+      <div class="gallery-grid">
+        <!-- 甜點照片卡 1 -->
+        <div class="gallery-card">
+          <div class="gallery-img-wrapper">
+            <img src="images/strawberry_shortcake.png" alt="招牌草莓鮮奶油蛋糕" class="gallery-img" loading="lazy">
+            <span class="price-tag">NT$180／片</span>
+          </div>
+          <div class="gallery-info">
+            <h3>招牌草莓鮮奶油蛋糕</h3>
+            <p>當季草莓搭配蓬鬆綿密蛋糕體與輕盈鮮奶油，甜度輕盈不膩口。</p>
+          </div>
+        </div>
+
+        <!-- 甜點照片卡 2 -->
+        <div class="gallery-card">
+          <div class="gallery-img-wrapper">
+            <img src="images/caramel_pudding.png" alt="焦糖布丁" class="gallery-img" loading="lazy">
+            <span class="price-tag">NT$120</span>
+          </div>
+          <div class="gallery-info">
+            <h3>焦糖布丁</h3>
+            <p>滑順細緻的蛋香口感，淋上苦甜適中的手作琥珀焦糖液。</p>
+          </div>
+        </div>
+
+        <!-- 甜點照片卡 3 -->
+        <div class="gallery-card">
+          <div class="gallery-img-wrapper">
+            <img src="images/basque_cheesecake.png" alt="海鹽焦糖巴斯克" class="gallery-img" loading="lazy">
+            <span class="price-tag">NT$150／片</span>
+          </div>
+          <div class="gallery-info">
+            <h3>海鹽焦糖巴斯克</h3>
+            <p>濃郁微焦的半熟乳酪風味，佐以微鹹海鹽與焦糖香氣絕配。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 美味菜單 -->
+  <section id="menu" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>美味菜單</h2>
+        <p class="title-sub">Menu</p>
+      </div>
+
+      <div class="menu-wrapper">
+        <!-- 甜點類 -->
+        <div class="menu-category">
+          <h3>手作甜點</h3>
+          <ul class="menu-list">
+            <li>
+              <span class="item-name">招牌草莓鮮奶油蛋糕</span>
+              <span class="item-dots"></span>
+              <span class="item-price">NT$180／片</span>
+            </li>
+            <li>
+              <span class="item-name">焦糖布丁</span>
+              <span class="item-dots"></span>
+              <span class="item-price">NT$120</span>
+            </li>
+            <li>
+              <span class="item-name">海鹽焦糖巴斯克</span>
+              <span class="item-dots"></span>
+              <span class="item-price">NT$150／片</span>
+            </li>
+            <li>
+              <span class="item-name">伯爵茶檸檬磅蛋糕</span>
+              <span class="item-dots"></span>
+              <span class="item-price">NT$110／片</span>
+            </li>
+            <li>
+              <span class="item-name">季節水果塔</span>
+              <span class="item-dots"></span>
+              <span class="item-price">NT$180～220</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 飲品與套餐 -->
+        <div class="menu-category">
+          <h3>飲品與企劃套餐</h3>
+          <ul class="menu-list">
+            <li>
+              <span class="item-name">拿鐵咖啡</span>
+              <span class="item-dots"></span>
+              <span class="item-price">NT$130</span>
+            </li>
+            <li>
+              <span class="item-name">伯爵鮮奶茶</span>
+              <span class="item-dots"></span>
+              <span class="item-price">NT$140</span>
+            </li>
+            <li class="featured-item">
+              <span class="item-name">午後甜點套餐 <small class="tag-badge">人氣套餐</small></span>
+              <span class="item-dots"></span>
+              <span class="item-price">NT$280</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JS 互動功能專區 (優化手機觸控體驗) -->
+  <section id="interactive" class="section bg-cream">
+    <div class="container">
+      <div class="section-title">
+        <h2>拾光互動體驗</h2>
+        <p class="title-sub">Interactive Features</p>
+      </div>
+
+      <div class="interactive-grid">
+        <!-- 功能 1：心情甜點抽卡 -->
+        <div class="interactive-card">
+          <h3>🎲 拾光心情甜點抽卡</h3>
+          <p class="card-desc">選擇現在的心情，讓拾光甜室為你推薦今天最適合的小甜心。</p>
+          <div class="mood-selector">
+            <button class="mood-btn" onclick="drawMoodCard('rest')">☕ 忙碌後想好好放空</button>
+            <button class="mood-btn" onclick="drawMoodCard('sweet')">🍓 想要甜蜜的幸福感</button>
+            <button class="mood-btn" onclick="drawMoodCard('tea')">🌿 想品嚐優雅茶香</button>
+          </div>
+          <div id="mood-result" class="result-box hidden">
+            <h4 id="recommend-title"></h4>
+            <p id="recommend-desc"></p>
+            <span id="recommend-price" class="tag-price"></span>
+          </div>
+        </div>
+
+        <!-- 功能 2：智慧低消試算器 (手機大觸控塊式 Checkbox) -->
+        <div class="interactive-card">
+          <h3>🧮 門市低消智慧試算器</h3>
+          <p class="card-desc">門市採自由入座，每人低消為一杯飲品或一份甜點。</p>
+          <div class="calculator-form">
+            <div class="form-group row-align">
+              <label for="people-count">同行人數：</label>
+              <div class="counter-input-group">
+                <button type="button" class="btn-counter" onclick="adjustPeople(-1)">-</button>
+                <input type="number" id="people-count" value="2" min="1" max="10" readonly onchange="calculateMinSpend()">
+                <button type="button" class="btn-counter" onclick="adjustPeople(1)">+</button>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="group-title">點選欲點品項 (單手觸控優化)：</label>
+              <div class="touch-checkbox-grid">
+                <label class="touch-btn">
+                  <input type="checkbox" class="calc-item" data-type="drink" data-price="130" onchange="calculateMinSpend()">
+                  <span class="btn-box">☕ 拿鐵咖啡 <small>NT$130</small></span>
+                </label>
+                <label class="touch-btn">
+                  <input type="checkbox" class="calc-item" data-type="drink" data-price="140" onchange="calculateMinSpend()">
+                  <span class="btn-box">🧋 伯爵鮮奶茶 <small>NT$140</small></span>
+                </label>
+                <label class="touch-btn">
+                  <input type="checkbox" class="calc-item" data-type="dessert" data-price="180" onchange="calculateMinSpend()">
+                  <span class="btn-box">🍰 草莓蛋糕 <small>NT$180</small></span>
+                </label>
+                <label class="touch-btn">
+                  <input type="checkbox" class="calc-item" data-type="dessert" data-price="120" onchange="calculateMinSpend()">
+                  <span class="btn-box">🍮 焦糖布丁 <small>NT$120</small></span>
+                </label>
+                <label class="touch-btn">
+                  <input type="checkbox" class="calc-item" data-type="dessert" data-price="150" onchange="calculateMinSpend()">
+                  <span class="btn-box">🧀 巴斯克蛋糕 <small>NT$150</small></span>
+                </label>
+                <label class="touch-btn highlight">
+                  <input type="checkbox" class="calc-item" data-type="combo" data-price="280" onchange="calculateMinSpend()">
+                  <span class="btn-box">✨ 午後甜點套餐 <small>NT$280</small></span>
+                </label>
+              </div>
+            </div>
+            <div id="calc-result" class="calc-status">請點擊上方品項進行試算</div>
+          </div>
+        </div>
+
+        <!-- 功能 3：每週日「拾光午後」倒數 -->
+        <div class="interactive-card">
+          <h3>⏳ 下一次「拾光午後」倒數</h3>
+          <p class="card-desc">每週日下午舉辦限定甜點與飲品組合企劃，用一個下午好好休息。</p>
+          <div class="countdown-display" id="sunday-countdown">載入倒數時間中...</div>
+        </div>
+
+        <!-- 功能 4：會員生日禮預覽 -->
+        <div class="interactive-card">
+          <h3>🎁 會員生日禮與季節限定</h3>
+          <p class="card-desc">每月推出一款季節限定甜點，生日月份提供會員專屬小點心一份。</p>
+          <div class="form-group">
+            <label for="birth-month">選擇你的生日月份：</label>
+            <select id="birth-month" class="mobile-select" onchange="checkBirthdayPerks()">
+              <option value="">-- 請選擇月份 --</option>
+              <option value="1">1 月</option><option value="2">2 月</option><option value="3">3 月</option>
+              <option value="4">4 月</option><option value="5">5 月</option><option value="6">6 月</option>
+              <option value="7">7 月</option><option value="8">8 月</option><option value="9">9 月</option>
+              <option value="10">10 月</option><option value="11">11 月</option><option value="12">12 月</option>
+            </select>
+          </div>
+          <div id="perk-result" class="result-box hidden">
+            <p id="perk-text"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 門市規範與限定活動 -->
+  <section id="rules" class="section">
+    <div class="container">
+      <div class="rules-grid">
+        <div class="rules-box">
+          <h3>門市用餐規範</h3>
+          <ul>
+            <li>採自由入座制，每人低消一杯飲品或一份甜點。</li>
+            <li>尖峰時段用餐時間以 90 分鐘為原則。</li>
+            <li>店內不開放大聲播放音樂及長時間佔用座位，維護舒適環境。</li>
+          </ul>
+        </div>
+        <div class="events-box">
+          <h3>品牌活動與會員專屬</h3>
+          <ul>
+            <li><strong>每週日下午「拾光午後」：</strong>提供限定甜點與飲品組合，讓您用一個下午好好休息。</li>
+            <li><strong>每月季節限定：</strong>每月推出一款「季節限定甜點」。</li>
+            <li><strong>生日專屬禮：</strong>生日月份提供會員小點心一份。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 門市與地圖導航 (手機適配) -->
+  <section id="contact" class="section bg-cream">
+    <div class="container">
+      <div class="section-title">
+        <h2>門市與地圖導航</h2>
+        <p class="title-sub">Location & Google Maps</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="info-card">
+          <div class="info-item">
+            <strong>📍 店面地址：</strong>
+            <span>台中市日光區拾光路18號</span>
+          </div>
+          <div class="info-item">
+            <strong>📞 聯絡電話：</strong>
+            <a href="tel:0412345678" class="tel-link">04-1234-5678 (點擊撥號)</a>
+          </div>
+          <div class="info-item">
+            <strong>🕒 營業時間：</strong>
+            <span>11:00～20:00（週一公休）</span>
+          </div>
+          <div class="info-item">
+            <strong>🚃 交通指引：</strong>
+            <span>距離「日光車站」步行約 5 分鐘；附近設有付費停車場。</span>
+          </div>
+          <div class="nav-btn-wrapper">
+            <a href="https://maps.google.com/?q=台中市日光區拾光路18號" target="_blank" class="btn-map-nav">
+              🗺️ 開啟 Google 地圖手持導航
+            </a>
+          </div>
+        </div>
+
+        <div class="map-box">
+          <div class="map-header">
+            <h3>📍 門市 Google 地圖</h3>
+            <p>雙指縮放或點擊按鈕開啟地圖指引</p>
+          </div>
+          <div class="map-iframe-container">
+            <iframe 
+              title="拾光甜室 Google 地圖"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3640.4000000000005!2d120.68!3d24.15!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDA5JzAwLjAiTiAxMjDCsDQwJzE4LjAiRQ!5e0!3m2!1szh-TW!2stw!4v1600000000000!5m2!1szh-TW!2stw" 
+              width="100%" 
+              height="280" 
+              style="border:0; border-radius:12px;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 底部固定便利列 (Mobile Floating Action Bar) -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:0412345678" class="bar-btn">📞 電話撥號</a>
+    <a href="#interactive" class="bar-btn highlight">🧮 低消試算</a>
+    <a href="https://maps.google.com/?q=台中市日光區拾光路18號" target="_blank" class="bar-btn">🗺️ 地圖導航</a>
+  </div>
+
+  <!-- 頁尾 -->
+  <footer>
+    <div class="container">
+      <p>&copy; 拾光甜室 Time Sweet Room. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
